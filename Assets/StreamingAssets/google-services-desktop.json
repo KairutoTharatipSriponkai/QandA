@@ -1,0 +1,37 @@
+{
+  "project_info": {
+    "project_number": "214634128892",
+    "firebase_url": "https://mission-game-62b2e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "mission-game-62b2e",
+    "storage_bucket": "mission-game-62b2e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214634128892:ios:3dad7efe3df3a15c62fe79",
+        "android_client_info": {
+          "package_name": "com.QandA.game2D"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyACToIK5OodZuz6KG63cdA7zsr2c3k65Jg"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "214634128892-bo9199b8i185ontjoci74ov43q118v5n.apps.googleusercontent.com"
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}

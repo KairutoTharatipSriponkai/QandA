@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "214634128892",
+    "firebase_url": "https://mission-game-62b2e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "mission-game-62b2e",
+    "storage_bucket": "mission-game-62b2e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214634128892:android:421137778cdcf4b962fe79",
+        "android_client_info": {
+          "package_name": "com.QandA.game2D"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "214634128892-89vfige9cf70us7s6tm3hb1742hshjc6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.QandA.game2D",
+            "certificate_hash": "b0f86abb46b41fcdc59b35a34c141364df33dca1"
+          }
+        },
+        {
+          "client_id": "214634128892-qrabda65884britvrqsbfrs3eo04h1mn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrJs0U0rZkA4weuOjPEgtFZFPOc6aNtEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "214634128892-qrabda65884britvrqsbfrs3eo04h1mn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "214634128892-bo9199b8i185ontjoci74ov43q118v5n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.QandA.game2D"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
